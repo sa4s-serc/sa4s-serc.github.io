@@ -13,5 +13,6 @@
   <url><loc>https://sa4s-serc.github.io/spotlight</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://sa4s-serc.github.io/agenticai</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://sa4s-serc.github.io/autose</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://sa4s-serc.github.io/apply</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://sa4s-serc.github.io/vacancies</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 </urlset>
