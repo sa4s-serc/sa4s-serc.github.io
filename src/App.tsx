@@ -23,6 +23,7 @@ const NotFound = lazy(() => import("./pages/NotFound"));
 const AgenticAI = lazy(() => import("./pages/AgenticAI"));
 const AutoSE = lazy(() => import("./pages/AutoSE"));
 const Spotlight = lazy(() => import("./pages/Spotlight"));
+const Apply = lazy(() => import("./pages/Apply"));
 
 const queryClient = new QueryClient();
 
@@ -50,6 +51,7 @@ const App = () => (
               <Route path="/spotlight" element={<Spotlight />} />
               <Route path="/agenticai" element={<AgenticAI />} />
               <Route path="/autose" element={<AutoSE />} />
+              <Route path="/apply" element={<Apply />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>

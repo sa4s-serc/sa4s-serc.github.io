@@ -117,13 +117,23 @@ const Hero = () => {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 2.2 }}
         >
-          <Link
-            to="/research"
-            className="order-first lg:order-last w-full lg:w-auto inline-flex justify-center items-center gap-1.5 lg:gap-2 px-3 py-2 lg:px-5 lg:py-2.5 rounded-full bg-[#2D6A4F] text-[#EDE8DF] hover:bg-[#1D5038] transition-all duration-200 text-xs lg:text-sm font-medium shadow-sm group"
-          >
-            Explore our research
-            <ArrowRight size={12} className="group-hover:translate-x-0.5 transition-transform duration-150" />
-          </Link>
+          {/* side by side on phones too, so the hero keeps its height */}
+          <div className="order-first lg:order-last flex w-full lg:w-auto gap-2 lg:gap-3">
+            <Link
+              to="/research"
+              className="flex-1 lg:flex-none whitespace-nowrap inline-flex justify-center items-center gap-1.5 lg:gap-2 px-3 py-2 lg:px-5 lg:py-2.5 rounded-full bg-[#2D6A4F] text-[#EDE8DF] hover:bg-[#1D5038] transition-all duration-200 text-xs lg:text-sm font-medium shadow-sm group"
+            >
+              Explore our research
+              <ArrowRight size={12} className="hidden lg:block group-hover:translate-x-0.5 transition-transform duration-150" />
+            </Link>
+            <Link
+              to="/apply"
+              className="flex-1 lg:flex-none whitespace-nowrap inline-flex justify-center items-center gap-1.5 lg:gap-2 px-3 py-2 lg:px-5 lg:py-2.5 rounded-full border border-[#2D6A4F] text-[#2D6A4F] hover:bg-[#2D6A4F] hover:text-[#EDE8DF] transition-all duration-200 text-xs lg:text-sm font-medium group"
+            >
+              Apply to join us
+              <ArrowRight size={12} className="hidden lg:block group-hover:translate-x-0.5 transition-transform duration-150" />
+            </Link>
+          </div>
           <button
             onClick={togglePodcast}
             className="lg:w-auto inline-flex justify-center items-center gap-1.5 lg:gap-3 px-2.5 py-1 lg:px-5 lg:py-2.5 rounded-full bg-[#E8E2D8] border border-[#C8C2B6] text-[#5A5040] hover:bg-[#DDD7CB] hover:text-[#3A3028] transition-all duration-200 text-[11px] lg:text-sm font-medium shadow-sm"

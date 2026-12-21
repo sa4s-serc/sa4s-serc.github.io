@@ -6,7 +6,6 @@ import Hero from '../components/Hero';
 import PulseStrip from '../components/PulseStrip';
 import FeaturedNews from '../components/FeaturedNews';
 import LogoCloud from '../components/LogoCloud';
-import AutoSELaunchBar from '../components/AutoSELaunchBar';
 import AutoSEPreview from '../components/AutoSEPreview';
 import allSpotlightItems from 'virtual:spotlight';
 const spotlightItems = allSpotlightItems.filter((s) => s.homepage).slice(0, 10);
@@ -413,8 +412,6 @@ const Index = () => {
       >
         <LogoCloud />
       </motion.div>
-
-      <AutoSELaunchBar />
 
     </div>
   );
